@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7596804137214860574
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5283722778109868658}
+  - component: {fileID: 6027523670897473424}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5283722778109868658
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7596804137214860574}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6027523670897473424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7596804137214860574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 144061dc156177942a59597e7ae4bf87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Core.AudioManager
+  persistAcrossScenes: 1
+  sfxClips:
+  - {fileID: 8300000, guid: ea23338b91d76344da4a3ce504ecf088, type: 3}
+  - {fileID: 8300000, guid: 53c060c5e495141479ad73b64a9cae51, type: 3}
+  - {fileID: 8300000, guid: beb62666109cd814eab644ba50d1a271, type: 3}
+  - {fileID: 8300000, guid: 384835fe723e0b649a0442e5fb8c4a9a, type: 3}
+  - {fileID: 8300000, guid: 3c07fe8149a09b7459e2552d02891d9f, type: 3}
+  - {fileID: 8300000, guid: 9ce200a66e86b52479bf52ea4dda41ab, type: 3}
+  - {fileID: 8300000, guid: 7090c2a0d631ded459cab1b86a55c028, type: 3}
+  - {fileID: 8300000, guid: 47bbb0893560b7f4fb57adfa781aa392, type: 3}
+  - {fileID: 8300000, guid: 21a85b8b809c5ab4e97f303575011fa1, type: 3}
+  - {fileID: 8300000, guid: 439ebdbca0ad0aa428495dce66164fc5, type: 3}
+  - {fileID: 8300000, guid: 78f5b0c10b4ea634da623de52b29c27d, type: 3}
+  - {fileID: 8300000, guid: e363ffce517f7bd4cb738d06b2e6ed2a, type: 3}
+  - {fileID: 8300000, guid: 47f853331439cbd49bf43038b2e21627, type: 3}
+  - {fileID: 8300000, guid: c26f3baa39720b64e8d335b01d487a6a, type: 3}
+  - {fileID: 8300000, guid: c32d9b0b2d605a94da7fe80d07f53ffb, type: 3}
+  - {fileID: 8300000, guid: 8f4ebc88e7c6b3d4cab42c6a1868016f, type: 3}
+  - {fileID: 8300000, guid: b2de98b7fafe24a4c92f38563e308e5c, type: 3}
+  - {fileID: 8300000, guid: e7484a46742f7ef43b14132aaa58021d, type: 3}
+  - {fileID: 8300000, guid: b197bf628fda62a439cd541d320c8fdb, type: 3}
+  - {fileID: 8300000, guid: b025aa75a887f0c46913eaff8ad1fad0, type: 3}
+  - {fileID: 8300000, guid: 64b18725fbd0d1343acbf737437c0c9a, type: 3}
+  - {fileID: 8300000, guid: 8fd0eea458b5a0c45b2f03eb4ea5a818, type: 3}
+  - {fileID: 8300000, guid: 1e94e9a1c713ab04b873579979e7ce07, type: 3}
+  - {fileID: 8300000, guid: b361b10758c606347a18d8b52ef896c4, type: 3}
+  - {fileID: 8300000, guid: b375c002328acc04cb846e7b0c433731, type: 3}
+  - {fileID: 8300000, guid: f63f718f036ea7f4496dd60266a19c59, type: 3}
+  - {fileID: 8300000, guid: 998279d5923566f46a979b6b31a402f1, type: 3}
+  - {fileID: 8300000, guid: 66766987b28f28d4f8c8283807f2562a, type: 3}
+  - {fileID: 8300000, guid: 1b9d57f9140a1c04d8eebff9ba51b82e, type: 3}
+  - {fileID: 8300000, guid: a11bb0893e456e248a05c70d962fffda, type: 3}
+  - {fileID: 8300000, guid: a79162b6ee8bca944a0a095c26f95924, type: 3}
+  musicClips:
+  - {fileID: 8300000, guid: 352359a954603ee47a304d9977e9ac2b, type: 3}
+  - {fileID: 8300000, guid: 10a4ee4844281514db73ec25fc744f92, type: 3}
+  - {fileID: 8300000, guid: 3ef8724653abf81489b6ccaaa7ca2e55, type: 3}
+  - {fileID: 8300000, guid: 1f8b22580158c244586a00e53d3b664b, type: 3}
+  masterVolume: 0.8
+  musicVolume: 0.32
+  sfxVolume: 0.8

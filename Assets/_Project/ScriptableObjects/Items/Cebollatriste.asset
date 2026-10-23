@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8643b79523eeb83448f07e1c26e00a3b, type: 3}
+  m_Name: Cebollatriste
+  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Items.PassiveItemData
+  itemName: Cebolla triste
+  description: "Disparas m\xE1s r\xE1pido, aunque lloras un poco."
+  icon: {fileID: 21300000, guid: 38c47565783c7b942a8a360733e7c411, type: 3}
+  modifiers:
+  - Stat: 2
+    FlatBonus: 0.6
+    PercentBonus: 0
+  maxHealthBonusHalfHearts: 0
+  healOnPickup: 1
+  pickupMessage: "\xA1Cebolla triste! +0.6 cadencia"
+  pickupTextColor: {r: 1, g: 0.75, b: 0.3, a: 1}

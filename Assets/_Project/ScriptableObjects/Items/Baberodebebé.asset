@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8643b79523eeb83448f07e1c26e00a3b, type: 3}
+  m_Name: "Baberodebeb\xE9"
+  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Items.PassiveItemData
+  itemName: "Babero de beb\xE9"
+  description: Recoge migajas de valor incalculable.
+  icon: {fileID: 21300000, guid: 1ef859641e92a274aac7bc9a0afe5786, type: 3}
+  modifiers:
+  - Stat: 0
+    FlatBonus: 0.8
+    PercentBonus: 0
+  maxHealthBonusHalfHearts: 2
+  healOnPickup: 1
+  pickupMessage: "\xA1Babero! +1 coraz\xF3n y da\xF1o"
+  pickupTextColor: {r: 0.95, g: 0.92, b: 0.8, a: 1}

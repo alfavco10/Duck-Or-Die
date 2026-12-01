@@ -9,8 +9,8 @@ namespace DuckOrDie.Player
     ///
     /// Controles:
     ///  - WASD: mover
-    ///  - Flechas: apuntar y disparar (auto-fire tipo Isaac)
-    ///  - Clic izquierdo: disparar hacia el cursor
+    ///  - Flechas: apuntar, girar al pato y disparar (auto-fire tipo Isaac)
+    ///  - Clic izquierdo: disparar en la dirección apuntada con las flechas
     ///  - Clic derecho / E: bate de béisbol
     ///  - Espacio: colocar bomba
     ///  - Q: usar objeto activo (reservado)
@@ -36,7 +36,7 @@ namespace DuckOrDie.Player
                 worldCamera = Camera.main;
 
             if (worldCamera == null)
-                Debug.LogWarning("[PlayerInputHandler] No hay cámara asignada. El apuntado con ratón no funcionará.", this);
+                Debug.LogWarning("[PlayerInputHandler] No hay cámara asignada. No se podrá calcular la posición del ratón.", this);
         }
 
         private void Update()

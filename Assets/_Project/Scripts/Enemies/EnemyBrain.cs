@@ -99,6 +99,9 @@ namespace DuckOrDie.Enemies
 
         public int MinFloor => minFloor;
 
+        /// <summary>Avisa al Animator cuando el enemigo empieza una acción ofensiva.</summary>
+        public event System.Action Attacked;
+
         private void Awake()
         {
             _rb = GetComponent<Rigidbody2D>();
@@ -291,6 +294,7 @@ namespace DuckOrDie.Enemies
                     {
                         _lockedDirection = direction;
                         SetState(State.Dash, 0.32f);
+                        Attacked?.Invoke();
                     }
                     break;
 
@@ -323,6 +327,7 @@ namespace DuckOrDie.Enemies
                     if (_stateTimer >= _stateDuration)
                     {
                         SetState(State.Dash, 0.48f);
+                        Attacked?.Invoke();
                         if (AudioManager.HasInstance)
                             AudioManager.Instance.PlaySfx(Sfx.EnemyShoot, 0.35f, 0.7f);
                     }
@@ -463,6 +468,7 @@ namespace DuckOrDie.Enemies
             if (projectilePrefab == null)
                 return;
 
+            Attacked?.Invoke();
             StartCoroutine(VolleyRoutine(direction, count, spread, bursts, delay));
 
             if (playSound && AudioManager.HasInstance)
@@ -492,6 +498,8 @@ namespace DuckOrDie.Enemies
         {
             if (projectilePrefab == null)
                 return;
+
+            Attacked?.Invoke();
 
             for (int i = 0; i < count; i++)
             {
@@ -594,6 +602,7 @@ namespace DuckOrDie.Enemies
             _state = State.Fuse;
             _stateDuration = fuseTime;
             _stateTimer = 0f;
+            Attacked?.Invoke();
         }
 
         private void Explode()

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "unity": {
+      "type": "local",
+      "command": [
+        "C:\\Users\\almac\\.unity\\relay\\relay_win.exe",
+        "--mcp",
+        "--project-path",
+        "C:\\Users\\almac\\Duck Or Die"
+      ],
+      "timeout": 120000,
+      "enabled": true
+    },
+    "unity-files": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\almac\\Desktop\\Bebo\\duck-or-die"
+      ],
+      "timeout": 60000,
+      "enabled": true
+    }
+  }
+}

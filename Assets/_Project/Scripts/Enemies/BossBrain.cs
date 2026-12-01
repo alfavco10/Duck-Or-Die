@@ -48,6 +48,9 @@ namespace DuckOrDie.Enemies
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private GameObject slamEffectPrefab;
 
+        /// <summary>Avisa al Animator cuando el jefe empieza una acción ofensiva.</summary>
+        public event System.Action Attacked;
+
         private Rigidbody2D _rb;
         private EnemyHealth _health;
         private Transform _player;
@@ -203,6 +206,7 @@ namespace DuckOrDie.Enemies
         {
             _attacking = true;
             _attackTimer = attackInterval + Random.Range(-0.25f, 0.4f);
+            Attacked?.Invoke();
 
             switch (kind)
             {
@@ -429,6 +433,7 @@ namespace DuckOrDie.Enemies
             if (projectilePrefab == null)
                 return;
 
+            Attacked?.Invoke();
             float total = angleStep * (count - 1);
             float start = -total * 0.5f;
 

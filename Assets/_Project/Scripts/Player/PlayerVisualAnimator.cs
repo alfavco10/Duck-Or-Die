@@ -15,6 +15,7 @@ namespace DuckOrDie.Player
         [SerializeField] private Transform visual;
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private Rigidbody2D body;
+        [SerializeField] private DuckAnimatorDriver duckAnimator;
 
         [Header("Caminar")]
         [SerializeField, Min(0f)] private float bobHeight = 0.055f;
@@ -59,6 +60,9 @@ namespace DuckOrDie.Player
 
             if (body == null)
                 body = GetComponentInParent<Rigidbody2D>();
+
+            if (duckAnimator == null)
+                duckAnimator = GetComponent<DuckAnimatorDriver>();
 
             _baseLocalPosition = visual.localPosition;
             _baseScale = visual.localScale;
@@ -116,6 +120,9 @@ namespace DuckOrDie.Player
 
             _kick = 1f;
             _kickDirection = direction.sqrMagnitude > 0.0001f ? direction.normalized : Vector2.down;
+
+            if (duckAnimator != null)
+                duckAnimator.PlayShoot();
         }
 
         private void HandleDamage(int amount)
@@ -126,6 +133,9 @@ namespace DuckOrDie.Player
             _squash = damageSquash;
             _kick = 1f;
             _kickDirection = Vector2.down;
+
+            if (duckAnimator != null)
+                duckAnimator.PlayHurt();
         }
 
         private void HandleDeath()
@@ -134,6 +144,10 @@ namespace DuckOrDie.Player
                 return;
 
             _dead = true;
+
+            if (duckAnimator != null)
+                duckAnimator.PlayDeath();
+
             if (_deathRoutine != null)
                 StopCoroutine(_deathRoutine);
             _deathRoutine = StartCoroutine(DeathRoutine());

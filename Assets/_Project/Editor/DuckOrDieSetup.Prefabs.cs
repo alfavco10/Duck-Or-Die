@@ -315,7 +315,10 @@ namespace DuckOrDie.EditorTools
             SetFloat(contact, "knockbackForce", 6f);
             SetFloat(contact, "cooldown", 0.85f);
 
-            return SavePrefab(root, PrefabDir + "/Enemies/" + name + ".prefab");
+            string path = PrefabDir + "/Enemies/" + name + ".prefab";
+            GameObject prefab = SavePrefab(root, path);
+            CharacterArtGenerator.ApplyToEnemyPrefab(path, CharacterArtGenerator.GetSpec(name));
+            return prefab;
         }
 
         private static void CreateBossPrefabs()
@@ -426,7 +429,10 @@ namespace DuckOrDie.EditorTools
             SetFloat(contact, "knockbackForce", 9f);
             SetFloat(contact, "cooldown", 0.9f);
 
-            return SavePrefab(root, PrefabDir + "/Enemies/" + name + ".prefab");
+            string path = PrefabDir + "/Enemies/" + name + ".prefab";
+            GameObject prefab = SavePrefab(root, path);
+            CharacterArtGenerator.ApplyToEnemyPrefab(path, CharacterArtGenerator.GetSpec(name));
+            return prefab;
         }
 
         // ---------------- PUERTAS, TRAMPILLA, BOMBAS ----------------
@@ -865,6 +871,9 @@ namespace DuckOrDie.EditorTools
             SetObject(visualAnimator, "visual", visual.transform);
             SetObject(visualAnimator, "spriteRenderer", visualRenderer);
             SetObject(visualAnimator, "body", rb);
+
+            // Si la hoja animada del pato ya existe, conecta Animator, clips y driver.
+            DuckSpriteGenerator.ApplyToPlayer(player, visual, visualRenderer);
 
             GameObject firePoint = new GameObject("FirePoint");
             firePoint.transform.SetParent(player.transform, false);

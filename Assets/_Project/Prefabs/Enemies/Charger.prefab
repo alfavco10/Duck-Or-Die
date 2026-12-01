@@ -312,7 +312,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8104293297692041080}
   - component: {fileID: 696478570899959984}
-  - component: {fileID: 4989693024431774750}
+  - component: {fileID: 2529837180858992821}
+  - component: {fileID: 962687084361927171}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -384,7 +385,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 8
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: ea654a60fd158e64ca2c9dcc7bcbeac0, type: 3}
+  m_Sprite: {fileID: -1847188416550148614, guid: b3c79aed496950e4fb984937e7c33bcd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -395,7 +396,29 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &4989693024431774750
+--- !u!95 &2529837180858992821
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6602782426221063416}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 714c3bec952814046a369df6b53276d2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &962687084361927171
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -404,10 +427,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 6602782426221063416}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 55cc9d814ecf44b4fac0f25b3886366b, type: 3}
+  m_Script: {fileID: 11500000, guid: e0f6a5c1a6105ff4f95e42c39e2d5123, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Core.IdleAnimator
-  bobHeight: 0.035
-  bobSpeed: 2.2
-  rotationAmount: 2.5
-  pulseAmount: 0.025
+  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Enemies.EnemyAnimatorDriver
+  animator: {fileID: 2529837180858992821}
+  body: {fileID: 4833161640024565696}
+  health: {fileID: 6291444603235620294}
+  moveThreshold: 0.2

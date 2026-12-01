@@ -166,6 +166,7 @@ namespace DuckOrDie.EditorTools
 
                 CreateSpriteMaterial();
                 CreateSprites();
+                CharacterArtGenerator.GenerateAllCharacters();
                 CreateItemAssets();
                 CreatePrefabs();
                 CreateScene();

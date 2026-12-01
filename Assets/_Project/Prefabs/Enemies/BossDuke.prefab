@@ -176,7 +176,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1207857646306288127}
   - component: {fileID: 3994847917304630069}
-  - component: {fileID: 7749940027126290803}
+  - component: {fileID: 3259642650736210919}
+  - component: {fileID: 2617327805903492817}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -248,7 +249,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 0d33c312b7f837e40a55019b8c78b7ae, type: 3}
+  m_Sprite: {fileID: 4892857718213114893, guid: cf77402989ff8ff4e8eaa47d3057755a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -259,7 +260,29 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &7749940027126290803
+--- !u!95 &3259642650736210919
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7389655275451423643}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f47e7e610eb9a464ea28bff6d4f69275, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2617327805903492817
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -268,13 +291,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 7389655275451423643}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 55cc9d814ecf44b4fac0f25b3886366b, type: 3}
+  m_Script: {fileID: 11500000, guid: e0f6a5c1a6105ff4f95e42c39e2d5123, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Core.IdleAnimator
-  bobHeight: 0.03
-  bobSpeed: 1.8
-  rotationAmount: 2.5
-  pulseAmount: 0.012
+  m_EditorClassIdentifier: Assembly-CSharp::DuckOrDie.Enemies.EnemyAnimatorDriver
+  animator: {fileID: 3259642650736210919}
+  body: {fileID: 6977872289734421652}
+  health: {fileID: 6243027370683968477}
+  moveThreshold: 0.2
 --- !u!1 &8023777247471857350
 GameObject:
   m_ObjectHideFlags: 0
@@ -333,7 +356,7 @@ Transform:
   m_GameObject: {fileID: 8708287723027406534}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.72, z: 0}
+  m_LocalPosition: {x: 0, y: 0.7814286, z: 0}
   m_LocalScale: {x: 1.9, y: 1.1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

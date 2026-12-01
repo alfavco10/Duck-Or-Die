@@ -5,7 +5,8 @@ using UnityEngine;
 namespace DuckOrDie.Player
 {
     /// <summary>
-    /// Disparo direccional (flechas o ratón) y ataque melee con bate.
+    /// Disparo direccional con las flechas y ataque melee con bate. El ratón
+    /// ya no orienta al pato: solo las flechas cambian su dirección.
     /// La cadencia, daño, rango, velocidad, número de lágrimas, tamaño y
     /// perforación salen de PlayerStats.
     /// </summary>
@@ -63,15 +64,12 @@ namespace DuckOrDie.Player
 
         private void UpdateAim()
         {
-            bool useArrows = input.ArrowFireHeld && input.ArrowAim.sqrMagnitude > 0.001f;
-
-            Vector2 mouseDirection = input.MouseWorldPosition - (Vector2)transform.position;
-            Vector2 direction = useArrows ? input.ArrowAim : mouseDirection;
-
-            if (direction.sqrMagnitude < 0.0001f)
+            // El pato solo se orienta con las flechas. El ratón ya no lo gira:
+            // si no hay flechas pulsadas, conserva la última dirección.
+            if (input.ArrowAim.sqrMagnitude < 0.0001f)
                 return;
 
-            _aimDirection = direction.normalized;
+            _aimDirection = input.ArrowAim.normalized;
             UpdateVisualFacing();
         }
 
